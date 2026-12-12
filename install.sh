@@ -5,7 +5,7 @@ set -e
 mkdir -p .opencode/agent
 for f in agents/*; do
   n=$(basename "$f")
-  case "$n" in README.md|install.sh) continue;; esac
+  case "$n" in AGENTS.md|board.md|requirements.md|README.md|install.sh) continue;; esac
   cp "$f" ".opencode/agent/$n.md"
 done
 mkdir -p .agents/reports

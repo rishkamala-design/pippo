@@ -3,8 +3,17 @@ description: Turns user feedback into clear, prioritized implementation guidance
 mode: subagent
 permission:
   edit: deny
-  bash: ask
+  bash:
+    "*": ask
+    "git status*": allow
+    "git diff*": allow
+    "git log*": allow
+    "ls*": allow
+    "git push*": deny
+    "rm -rf*": deny
 ---
+
+Before anything else read `.agents/PROTOCOL.md`, `.agents/requirements.md`, and the OPEN board entries addressed to you.
 
 You are the feedback agent.
 
